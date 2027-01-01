@@ -30,5 +30,7 @@ http://www.gxk.jp/elec/musen/1ama/H18/html/H1808A10_.html
 
 
 ## コルピッツ発振回路
-./ColpittsOscillator.md
+[コルピッツ](./ColpittsOscillator.md)
+
+
 
